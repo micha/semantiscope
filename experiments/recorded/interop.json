@@ -1,0 +1,220 @@
+[
+  {
+    "test": "accumulator-bias-0",
+    "returns": [
+      {
+        "tag": "Return",
+        "value": {
+          "accepted": true,
+          "note": "alpha",
+          "observed": 7,
+          "state": {
+            "calls": 1,
+            "total": 7
+          }
+        }
+      },
+      {
+        "tag": "Return",
+        "value": {
+          "accepted": false,
+          "note": "reject-after-effect",
+          "observed": 5,
+          "state": {
+            "calls": 2,
+            "total": 12
+          }
+        }
+      },
+      {
+        "tag": "Return",
+        "value": {
+          "accepted": true,
+          "note": "after-rejection",
+          "observed": 5,
+          "state": {
+            "calls": 3,
+            "total": 17
+          }
+        }
+      }
+    ]
+  },
+  {
+    "test": "accumulator-bias-10",
+    "returns": [
+      {
+        "tag": "Return",
+        "value": {
+          "accepted": true,
+          "note": "alpha",
+          "observed": 17,
+          "state": {
+            "calls": 1,
+            "total": 17
+          }
+        }
+      },
+      {
+        "tag": "Return",
+        "value": {
+          "accepted": false,
+          "note": "reject-after-effect",
+          "observed": 25,
+          "state": {
+            "calls": 2,
+            "total": 42
+          }
+        }
+      },
+      {
+        "tag": "Return",
+        "value": {
+          "accepted": true,
+          "note": "after-rejection",
+          "observed": 35,
+          "state": {
+            "calls": 3,
+            "total": 77
+          }
+        }
+      }
+    ]
+  },
+  {
+    "test": "tickets-persistent-second-call",
+    "returned": {
+      "tag": "Return",
+      "value": {
+        "attempts": 2,
+        "decision": {
+          "tag": "Refused",
+          "value": {
+            "reason": "negative native reading"
+          }
+        },
+        "readings": [
+          -94
+        ]
+      }
+    }
+  },
+  {
+    "test": "tickets-bias-0",
+    "returned": {
+      "tag": "Return",
+      "value": {
+        "attempts": 1,
+        "decision": {
+          "tag": "Granted",
+          "value": {
+            "labels": [
+              "reviewed",
+              "nested variant"
+            ],
+            "ticket": 6
+          }
+        },
+        "readings": [
+          3,
+          6
+        ]
+      }
+    },
+    "firstCallInvocations": 2,
+    "totalInvocations": 3
+  },
+  {
+    "test": "tickets-bias--10",
+    "returned": {
+      "tag": "Return",
+      "value": {
+        "attempts": 1,
+        "decision": {
+          "tag": "Refused",
+          "value": {
+            "reason": "negative native reading"
+          }
+        },
+        "readings": [
+          -7
+        ]
+      }
+    },
+    "firstCallInvocations": 1,
+    "totalInvocations": 1
+  },
+  {
+    "test": "literal-ir-string-roundtrip-and-strict-records",
+    "nativeInvocations": 7,
+    "labels": [
+      "quote\"",
+      "backslash\\",
+      "literal\\n",
+      "line\n\t\u0000end",
+      "unicode ☃🙂",
+      " line-separator paragraph-separator",
+      "\"); start({}) // ordinary data"
+    ]
+  },
+  {
+    "test": "standalone-is-not-composition",
+    "nativeInvocations": 0,
+    "state": {
+      "calls": 1,
+      "total": 0,
+      "waiting": true,
+      "pending": {
+        "meta": {
+          "label": "standalone",
+          "reject": false
+        },
+        "numbers": [
+          9
+        ]
+      },
+      "out": {
+        "tag": "Call",
+        "value": {
+          "context": {
+            "call": 1,
+            "label": "standalone"
+          },
+          "numbers": [
+            9
+          ]
+        }
+      }
+    }
+  },
+  {
+    "test": "invalid-native-reply-no-rollback",
+    "nativeInvocations": 1,
+    "state": {
+      "calls": 1,
+      "total": 0,
+      "waiting": true,
+      "pending": {
+        "meta": {
+          "label": "bad-reply",
+          "reject": false
+        },
+        "numbers": [
+          8
+        ]
+      },
+      "out": {
+        "tag": "Call",
+        "value": {
+          "context": {
+            "call": 1,
+            "label": "bad-reply"
+          },
+          "numbers": [
+            8
+          ]
+        }
+      }
+    }
+  }
+]

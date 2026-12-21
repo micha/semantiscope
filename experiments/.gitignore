@@ -1,0 +1,21 @@
+# The runners rebuild locally. Historical observations live in recorded/.
+/interop/native
+/interop/*.log
+/interop/discovery-*.json
+/interop/*evidence*.json
+
+/protocol/generated/
+/protocol/native/build/
+/protocol/native/evidence/
+/protocol/observation/build/
+/protocol/results/
+
+/conformance/artifacts/
+/conformance/*.itf.json
+
+/vertical/generated/
+/vertical/evidence/
+/vertical/native
+/vertical/mutants
+/vertical/test-codec
+/vertical/test-codec-sanitize

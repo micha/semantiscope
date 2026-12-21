@@ -1,0 +1,147 @@
+{
+  "versions": {
+    "quint": "0.34.0",
+    "python3": "Python 3.12.3",
+    "node": "v24.22.2"
+  },
+  "run_count": 20,
+  "status_counts": {
+    "pass": 10,
+    "nonconforming": 10
+  },
+  "checked_steps": 234,
+  "source_sha256": {
+    "apps.py": "ba074a272919588f3f799b78cc7807bbbdb84d9f610d9cef235992298fc0fcc3",
+    "bank.qnt": "dd150b474e9842046cd0a7165e8d929203c1d598bfebca07ff9c4d25eb8618ed",
+    "boundary.py": "f647c71e72886ae13d797f2f54e875f087687d4c3eb4fd42babcd459c2b3efab",
+    "dml.qnt": "7b9841e09424d5ac447661ed799f3a13ca0207b8f2aabf6780a1022e11b93337",
+    "mutants.py": "061d5f8468d043f85b6220aaad3ea14ed17c38b31e9c804757703a43badb24d0",
+    "replay.py": "6cda442af31e69db2965f08599336603705c6250a875b9cad22d40c0922694c4",
+    "run_demo.py": "25936044a557eacdc1cad0929a6fa552bdba9fd6a9096286941fb9ccfcc8ceea",
+    "test_apps.py": "27e9251988079e70fec3102795dc8b67299f199ab1933a9d561cd5dc2e447137",
+    "test_boundary.py": "cd728a57ff27599260bb6e613637ffe1354ff4b828fb9655346b9184121f4966",
+    "test_replay.py": "7b0401ed59edef310e4ca22c805d15c0c5a3cf4a077fd07f3f0cc059d13f3696"
+  },
+  "runs": [
+    {
+      "name": "dml-none-story-1-4",
+      "status": "pass",
+      "checked_steps": 4,
+      "failure_step": null
+    },
+    {
+      "name": "dml-wrong_result-story-1-4",
+      "status": "nonconforming",
+      "checked_steps": 3,
+      "failure_step": 3
+    },
+    {
+      "name": "dml-wrong_state-story-1-4",
+      "status": "nonconforming",
+      "checked_steps": 3,
+      "failure_step": 3
+    },
+    {
+      "name": "dml-erroneous_rejection-story-1-4",
+      "status": "nonconforming",
+      "checked_steps": 2,
+      "failure_step": 2
+    },
+    {
+      "name": "dml-lost_staged-story-1-4",
+      "status": "nonconforming",
+      "checked_steps": 3,
+      "failure_step": 3
+    },
+    {
+      "name": "dml-poison-story-1-4",
+      "status": "nonconforming",
+      "checked_steps": 3,
+      "failure_step": 3
+    },
+    {
+      "name": "dml-none-story-1-3",
+      "status": "pass",
+      "checked_steps": 3,
+      "failure_step": null
+    },
+    {
+      "name": "dml-none-generated-1-32",
+      "status": "pass",
+      "checked_steps": 32,
+      "failure_step": null
+    },
+    {
+      "name": "dml-none-generated-7-32",
+      "status": "pass",
+      "checked_steps": 32,
+      "failure_step": null
+    },
+    {
+      "name": "dml-none-generated-19-32",
+      "status": "pass",
+      "checked_steps": 32,
+      "failure_step": null
+    },
+    {
+      "name": "bank-none-story-1-4",
+      "status": "pass",
+      "checked_steps": 4,
+      "failure_step": null
+    },
+    {
+      "name": "bank-wrong_result-story-1-4",
+      "status": "nonconforming",
+      "checked_steps": 3,
+      "failure_step": 3
+    },
+    {
+      "name": "bank-wrong_state-story-1-4",
+      "status": "nonconforming",
+      "checked_steps": 3,
+      "failure_step": 3
+    },
+    {
+      "name": "bank-erroneous_rejection-story-1-4",
+      "status": "nonconforming",
+      "checked_steps": 2,
+      "failure_step": 2
+    },
+    {
+      "name": "bank-lost_staged-story-1-4",
+      "status": "nonconforming",
+      "checked_steps": 3,
+      "failure_step": 3
+    },
+    {
+      "name": "bank-poison-story-1-4",
+      "status": "nonconforming",
+      "checked_steps": 3,
+      "failure_step": 3
+    },
+    {
+      "name": "bank-none-story-1-3",
+      "status": "pass",
+      "checked_steps": 3,
+      "failure_step": null
+    },
+    {
+      "name": "bank-none-generated-1-32",
+      "status": "pass",
+      "checked_steps": 32,
+      "failure_step": null
+    },
+    {
+      "name": "bank-none-generated-7-32",
+      "status": "pass",
+      "checked_steps": 32,
+      "failure_step": null
+    },
+    {
+      "name": "bank-none-generated-19-32",
+      "status": "pass",
+      "checked_steps": 32,
+      "failure_step": null
+    }
+  ]
+}

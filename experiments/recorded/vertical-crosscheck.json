@@ -1,0 +1,14 @@
+{
+  "source_hashes_identical": true,
+  "native_binaries_identical": true,
+  "run_reports_identical": 38,
+  "failclosed_reports_identical": 4,
+  "counts": {
+    "conforming_composed_runs": 20,
+    "conforming_store_runs": 10,
+    "detected_negative_controls": 8,
+    "unexpected_failures": 0,
+    "conforming_outer_boundaries": 402,
+    "conforming_dependency_boundaries": 332
+  }
+}

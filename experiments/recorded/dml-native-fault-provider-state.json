@@ -1,0 +1,346 @@
+{
+  "module": "dml",
+  "provider": "native",
+  "label": "fault-provider-state",
+  "status": "nonconforming",
+  "requested_steps": 3,
+  "quint_version": "0.34.0",
+  "observations": [
+    {
+      "step": 1,
+      "input": {
+        "name": "",
+        "op": "begin",
+        "target": 0
+      },
+      "before": {
+        "app": {
+          "poisoned": false
+        },
+        "store": {
+          "active": false,
+          "published": [
+            {
+              "key": "main",
+              "value": 2
+            }
+          ],
+          "staged": []
+        }
+      },
+      "result": {
+        "code": "begun",
+        "ok": true
+      },
+      "after": {
+        "app": {
+          "poisoned": false
+        },
+        "store": {
+          "active": true,
+          "published": [
+            {
+              "key": "main",
+              "value": 2
+            }
+          ],
+          "staged": [
+            {
+              "key": "main",
+              "value": 2
+            }
+          ]
+        }
+      },
+      "accepted": true
+    }
+  ],
+  "dependency_observations": [
+    {
+      "instance": "store",
+      "input": {
+        "key": "",
+        "op": "begin",
+        "value": 0
+      },
+      "before": {
+        "active": false,
+        "published": [
+          {
+            "key": "main",
+            "value": 2
+          }
+        ],
+        "staged": []
+      },
+      "result": {
+        "code": "begun",
+        "found": false,
+        "ok": true,
+        "value": 0
+      },
+      "after": {
+        "active": true,
+        "published": [
+          {
+            "key": "main",
+            "value": 2
+          }
+        ],
+        "staged": [
+          {
+            "key": "main",
+            "value": 2
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "instance": "store",
+      "input": {
+        "key": "main",
+        "op": "get",
+        "value": 0
+      },
+      "before": {
+        "active": true,
+        "published": [
+          {
+            "key": "main",
+            "value": 2
+          }
+        ],
+        "staged": [
+          {
+            "key": "main",
+            "value": 2
+          }
+        ]
+      },
+      "result": {
+        "code": "found",
+        "found": true,
+        "ok": true,
+        "value": 2
+      },
+      "after": {
+        "active": true,
+        "published": [
+          {
+            "key": "main",
+            "value": 2
+          }
+        ],
+        "staged": [
+          {
+            "key": "main",
+            "value": 2
+          }
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "instance": "store",
+      "input": {
+        "key": "main",
+        "op": "put",
+        "value": 3
+      },
+      "before": {
+        "active": true,
+        "published": [
+          {
+            "key": "main",
+            "value": 2
+          }
+        ],
+        "staged": [
+          {
+            "key": "main",
+            "value": 2
+          }
+        ]
+      },
+      "result": {
+        "code": "written",
+        "found": true,
+        "ok": true,
+        "value": 3
+      },
+      "after": {
+        "active": true,
+        "published": [
+          {
+            "key": "main",
+            "value": 2
+          }
+        ],
+        "staged": [
+          {
+            "key": "main",
+            "value": 4
+          }
+        ]
+      },
+      "accepted": false,
+      "permitted": {
+        "result": {
+          "code": "written",
+          "found": true,
+          "ok": true,
+          "value": 3
+        },
+        "state": {
+          "active": true,
+          "published": [
+            {
+              "key": "main",
+              "value": 2
+            }
+          ],
+          "staged": [
+            {
+              "key": "main",
+              "value": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "instance": "app",
+      "kind": "compiled-native",
+      "module": "dml",
+      "command": [
+        "native",
+        "dml"
+      ],
+      "schema_id": "df905c12c9cadf921b8c8c1106e5690d07b8793166286e3cbabdf90eb89f49ed",
+      "binary_sha256": "64d7106c856fb8302083ed3637f7a42bf168cfd3b5c2e07eee6c59aa42be27e6",
+      "contract_sha256": "42c9bf334538a7311cf1d5a74544ebd4bb6b8e8add04a67c69398079b3a87fb3",
+      "depends_on": "store"
+    },
+    {
+      "instance": "store",
+      "kind": "compiled-native",
+      "module": "store",
+      "command": [
+        "mutants",
+        "store",
+        "state"
+      ],
+      "schema_id": "df905c12c9cadf921b8c8c1106e5690d07b8793166286e3cbabdf90eb89f49ed",
+      "binary_sha256": "1f53c24586c7542d07d7ffb5a2550fe318faa46cbd73621462943bb4f1975bf4",
+      "contract_sha256": "42c9bf334538a7311cf1d5a74544ebd4bb6b8e8add04a67c69398079b3a87fb3",
+      "depends_on": null
+    }
+  ],
+  "input_history": [
+    {
+      "name": "",
+      "op": "begin",
+      "target": 0
+    },
+    {
+      "name": "main",
+      "op": "set_ref",
+      "target": 3
+    },
+    {
+      "name": "missing",
+      "op": "set_ref",
+      "target": 3
+    }
+  ],
+  "contract_sha256": "42c9bf334538a7311cf1d5a74544ebd4bb6b8e8add04a67c69398079b3a87fb3",
+  "initial_observed": {
+    "app": {
+      "poisoned": false
+    },
+    "store": {
+      "active": false,
+      "published": [
+        {
+          "key": "main",
+          "value": 2
+        }
+      ],
+      "staged": []
+    }
+  },
+  "current_step": 2,
+  "failure_step": 2,
+  "failure_boundary": "store",
+  "first_rejected_boundary": {
+    "instance": "store",
+    "input": {
+      "key": "main",
+      "op": "put",
+      "value": 3
+    },
+    "before": {
+      "active": true,
+      "published": [
+        {
+          "key": "main",
+          "value": 2
+        }
+      ],
+      "staged": [
+        {
+          "key": "main",
+          "value": 2
+        }
+      ]
+    },
+    "result": {
+      "code": "written",
+      "found": true,
+      "ok": true,
+      "value": 3
+    },
+    "after": {
+      "active": true,
+      "published": [
+        {
+          "key": "main",
+          "value": 2
+        }
+      ],
+      "staged": [
+        {
+          "key": "main",
+          "value": 4
+        }
+      ]
+    },
+    "accepted": false,
+    "permitted": {
+      "result": {
+        "code": "written",
+        "found": true,
+        "ok": true,
+        "value": 3
+      },
+      "state": {
+        "active": true,
+        "published": [
+          {
+            "key": "main",
+            "value": 2
+          }
+        ],
+        "staged": [
+          {
+            "key": "main",
+            "value": 3
+          }
+        ]
+      }
+    }
+  }
+}
